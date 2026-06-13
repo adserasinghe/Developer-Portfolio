@@ -1,0 +1,6 @@
+{
+  "name": "Developer Portfolio",
+  "description": "A sophisticated, fully responsive dark-themed portfolio website featuring a professional preloader, interactive skill gauges, project filters, and a functional contact form with smooth animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
